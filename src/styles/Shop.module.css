@@ -1,0 +1,39 @@
+.shop-container {
+  width: 100%;
+}
+
+.shop-container h1 {
+  text-align: center;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 220px));
+  gap: 40px;
+  width: 75%;
+  list-style: none;
+  align-self: flex-start;
+  margin: 0 auto;
+}
+
+.filters {
+  display: flex;
+  gap: 2rem;
+  padding: 1rem 0;
+  margin: 0 auto;
+  width: fit-content;
+}
+
+.filters select {
+  border: none;
+  padding: 0.25rem;
+  color: #333;
+}
+
+.filters input {
+  border: none;
+  padding: 0.25rem;
+  font-size: 1rem;
+  margin-left: 0.5rem;
+  outline: none;
+}

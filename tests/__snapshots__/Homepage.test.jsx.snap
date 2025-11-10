@@ -1,0 +1,32 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Homepage snapshot > matches the previous snapshot 1`] = `
+<DocumentFragment>
+  <div
+    class="_homepage_a66c47"
+  >
+    <div
+      class="_container_a66c47"
+    >
+      <h1>
+        Shop and go!
+      </h1>
+      <p>
+        Make your shopping on the fly!
+      </p>
+    </div>
+    <a
+      class="_shop-btn_a66c47"
+      data-discover="true"
+      href="/shop"
+    >
+      Shop!
+    </a>
+    <img
+      alt="background image"
+      class="_bg-image_a66c47"
+      src="homepage-bg.jpg"
+    />
+  </div>
+</DocumentFragment>
+`;

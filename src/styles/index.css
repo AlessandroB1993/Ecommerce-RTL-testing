@@ -1,0 +1,38 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  background-color: #242424;
+  color: #b8e0bf;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* 57px is the height of the fixed navbar */
+.app {
+  padding-top: 70px;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+body {
+  height: 100vh;
+}
+
+h1 {
+  line-height: 1.5;
+  padding: 0.5rem 0;
+}
+
+.bold {
+  font-weight: 600;
+}
+
+a {
+  text-decoration: none;
+}
