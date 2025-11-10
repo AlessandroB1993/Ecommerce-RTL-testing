@@ -1,4 +1,6 @@
-# What I learnt
+This README is work in progress...
+
+# What I learned
 
 To test a react application we can use Vitest, which seems very similiar to Jest but useful in a Vite environment. But to complement that, and to replicate what an end-use would interact with our app we also need jsdom and React-Testing-Library + React + jest-dom + user-event as dev dependencies.
 
